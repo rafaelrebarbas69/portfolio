@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafael Rebarbas Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+body{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:30px;
+  color:white;
+  background: linear-gradient(-45deg,#9fa4a8,#00f2fe,#6a11cb,#2575fc);
+  background-size:400% 400%;
+  animation:waterMove 12s ease infinite;
+}
+
+@keyframes waterMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.container{
+  backdrop-filter: blur(18px);
+  background: rgba(255,255,255,0.1);
+  border:1px solid rgba(255,255,255,0.2);
+  padding:40px;
+  border-radius:22px;
+  width:95%;
+  max-width:1000px;
+  box-shadow:0 20px 50px rgba(0,0,0,0.3);
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:40px;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:white;
+  opacity:.85;
+}
+
+nav a:hover{opacity:1}
+
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  align-items:center;
+}
+
+.hero img{
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  object-fit:cover;
+  display:block;
+  margin:auto;
+  border:4px solid rgba(255,255,255,0.4);
+  box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+
+.hero h1{font-size:40px}
+.hero p{margin:15px 0;line-height:1.6}
+
+.btn{
+  display:inline-block;
+  padding:10px 22px;
+  border-radius:12px;
+  background:rgba(255,255,255,0.2);
+  border:1px solid rgba(255,255,255,0.3);
+  text-decoration:none;
+  color:white;
+}
+
+.section{margin-top:50px}
+
+/* SKILL BARS */
+.skill-box{margin-top:20px}
+
+.skill-title{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:6px;
+}
+
+.skill-bar{
+  width:100%;
+  height:10px;
+  background:rgba(255,255,255,0.2);
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.skill-progress{
+  height:100%;
+  background:linear-gradient(90deg,#00f2fe,#4facfe);
+}
+
+/* SOCIAL ICONS */
+.socials{
+  margin-top:15px;
+  display:flex;
+  gap:18px;
+  font-size:22px;
+}
+
+.socials a{
+  color:white;
+  transition:.3s;
+}
+
+.socials a:hover{
+  transform:scale(1.2);
+  color:#00f2fe;
+}
+
+.contact a{
+  display:block;
+  margin-top:10px;
+  color:white;
+  text-decoration:none;
+}
+
+footer{
+  text-align:center;
+  margin-top:40px;
+  font-size:14px;
+  opacity:.8;
+}
+
+@media(max-width:768px){
+.hero{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h2>Rafael Portfolio</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div>
+<h1>Hello, I'm Rafael Rebarbas</h1>
+<p>
+I am the most laziest person you ever met, the only thing i can do is sleep in work hours and don't mind my skills eme eme lang yan pero kaya kona man mag code "hello world" pwede nayan, So hire me already, hehe. 
+</p>
+
+<a class="btn" href="#contact">Contact Me</a>
+
+<div class="socials">
+<a href="https://www.instagram.com/rflrbrbs" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="mailto:rafaelrebarbas69@gmail.com"><i class="fas fa-envelope"></i></a>
+</div>
+
+</div>
+
+<img src="b0acfd0f-9bbd-4b05-83fd-6dea067f0071.jpg" alt="Rafael Rebarbas">
+
+</section>
+
+<section class="section" id="skills">
+<h2>My Skills</h2>
+
+<div class="skill-box">
+<div class="skill-title"><span>HTML</span><span>90%</span></div>
+<div class="skill-bar"><div class="skill-progress" style="width:90%"></div></div>
+</div>
+
+<div class="skill-box">
+<div class="skill-title"><span>CSS</span><span>85%</span></div>
+<div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div>
+</div>
+
+<div class="skill-box">
+<div class="skill-title"><span>Java</span><span>70%</span></div>
+<div class="skill-bar"><div class="skill-progress" style="width:70%"></div></div>
+</div>
+
+</section>
+
+<section class="section contact" id="contact">
+<h2>Contact</h2>
+
+<a href="mailto:rafaelrebarbas69@gmail.com">📧 rafaelrebarbas69@gmail.com</a>
+
+<div class="socials">
+<a href="https://www.instagram.com/rflrbrbs" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="mailto:rafaelrebarbas69@gmail.com"><i class="fas fa-envelope"></i></a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Rafael Rebarbas | Portfolio Website</p>
+</footer>
+
+</div>
+
+</body>
+</html>
